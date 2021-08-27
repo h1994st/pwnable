@@ -1,4 +1,5 @@
 from pwn import *
+from sh import rm
 
 
 def clean_files():
