@@ -2,6 +2,14 @@ from pwn import *
 
 
 def main():
+    """
+    References:
+
+    - http://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/
+    - https://cs.brown.edu/courses/cs033/docs/guides/x64_cheatsheet.pdf
+    - https://defuse.ca/online-x86-assembler.htm
+    - http://ref.x86asm.net/coder64.html
+    """
     context(arch="amd64", os="linux")
 
     server = remote("pwnable.kr", 9026)
