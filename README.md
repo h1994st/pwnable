@@ -1,6 +1,6 @@
 # Pwnable
 
-This repo includes my solutions to [pwnable.kr](https://pwnable.kr/)
+This repo includes my solutions to [pwnable.kr](https://pwnable.kr/) and [pwnable.tw](https://pwnable.tw/)
 
 ## Tools
 
