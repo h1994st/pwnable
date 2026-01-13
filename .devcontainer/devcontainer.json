@@ -23,7 +23,8 @@
 				"ms-python.isort",
 				"ms-python.python",
 				"ms-python.black-formatter",
-				"tamasfe.even-better-toml"
+				"tamasfe.even-better-toml",
+				"anthropic.claude-code"
 			],
 			"settings": {
 				"files.trimFinalNewlines": true,
