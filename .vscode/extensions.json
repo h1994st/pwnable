@@ -1,9 +1,9 @@
 {
-    "recommendations": [
-        "ms-python.isort",
-        "ms-python.python",
-        "ms-python.black-formatter",
-        "tamasfe.even-better-toml",
-        "anthropic.claude-code"
-    ]
+  "recommendations": [
+    "ms-python.python",
+    "tamasfe.even-better-toml",
+    "anthropic.claude-code",
+    "charliermarsh.ruff",
+    "astral-sh.ty"
+  ]
 }
