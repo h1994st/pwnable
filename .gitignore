@@ -1,4 +1,6 @@
 .gdb_history
+# coredump
+core
 
 # IDA
 *.id0
